@@ -1,0 +1,9 @@
+{
+  "name": "SmartExpense Pro",
+  "description": "A modern, intelligent expense tracker with Firebase integration and Gemini AI insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
